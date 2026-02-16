@@ -1,0 +1,183 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+// ─── AUTH & USERS ───────────────────────────────────
+
+model User {
+  id           String   @id @default(uuid())
+  email        String   @unique
+  passwordHash String
+  name         String
+  role         String   @default("student") // "student" | "parent" | "admin"
+  timezone     String   @default("Asia/Karachi")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  student Student?
+  parent  Parent?
+}
+
+model Student {
+  id     String @id @default(uuid())
+  userId String @unique
+  user   User   @relation(fields: [userId], references: [id])
+  age    Int?
+
+  // ─── Quran Learning State ───
+  currentPara         Int @default(1) // 1-30
+  currentAyah         Int @default(1)
+  totalAyahsCompleted Int @default(0)
+
+  // ─── Weakness Tracking (JSON strings for SQLite compat) ───
+  weakAreas       String @default("[]") // [{letter, frequency, lastSeen}]
+  mistakePatterns String @default("[]") // [{pattern, count, examples}]
+
+  // ─── Namaz Progress ───
+  namazSection   Int     @default(1)
+  namazCompleted Boolean @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  sessions  Session[]
+  schedules Schedule[]
+  reports   Report[]
+  parentId  String?
+  parent    Parent?   @relation(fields: [parentId], references: [id])
+}
+
+model Parent {
+  id       String    @id @default(uuid())
+  userId   String    @unique
+  user     User      @relation(fields: [userId], references: [id])
+  students Student[]
+}
+
+// ─── SCHEDULING ─────────────────────────────────────
+
+model Schedule {
+  id        String  @id @default(uuid())
+  studentId String
+  student   Student @relation(fields: [studentId], references: [id])
+
+  dayOfWeek  Int // 0=Sun ... 6=Sat
+  startTime  String // "16:00" in student's timezone
+  endTime    String // "16:30"
+  lessonType String // "quran" | "namaz"
+  isActive   Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([studentId, dayOfWeek])
+}
+
+// ─── SESSIONS ───────────────────────────────────────
+
+model Session {
+  id        String  @id @default(uuid())
+  studentId String
+  student   Student @relation(fields: [studentId], references: [id])
+
+  lessonType String // "quran" | "namaz"
+  status     String @default("scheduled") // "scheduled"|"active"|"completed"|"cancelled"|"interrupted"
+
+  // ─── Time ───
+  scheduledStart DateTime
+  scheduledEnd   DateTime
+  actualStart    DateTime?
+  actualEnd      DateTime?
+
+  // ─── Lesson Tracking ───
+  startPara    Int?
+  startAyah    Int?
+  endPara      Int?
+  endAyah      Int?
+  namazSection Int?
+
+  // ─── Metadata ───
+  disconnections Int @default(0)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  events SessionEvent[]
+  report Report?
+
+  @@index([studentId, status])
+}
+
+model SessionEvent {
+  id        String  @id @default(uuid())
+  sessionId String
+  session   Session @relation(fields: [sessionId], references: [id])
+
+  type      String // "recitation"|"correction"|"encouragement"|"mistake"|"ayah_advance"|"pause"|"resume"|"time_warning"
+  payload   String @default("{}") // JSON
+  timestamp DateTime @default(now())
+
+  @@index([sessionId, type])
+}
+
+// ─── REPORTS ────────────────────────────────────────
+
+model Report {
+  id        String  @id @default(uuid())
+  sessionId String  @unique
+  session   Session @relation(fields: [sessionId], references: [id])
+  studentId String
+  student   Student @relation(fields: [studentId], references: [id])
+
+  completedRange  String // "Para 1, Ayah 1-15"
+  mistakesFound   String @default("[]") // JSON
+  strengthsNoted  String @default("[]") // JSON
+  suggestions     String @default("[]") // JSON
+  nextStartPara   Int
+  nextStartAyah   Int
+  teacherFeedback String // Natural language summary
+
+  createdAt DateTime @default(now())
+
+  @@index([studentId])
+}
+
+// ─── CONTENT ────────────────────────────────────────
+
+model QuranPara {
+  id         Int    @id // 1-30
+  name       String // "Alif Lam Meem"
+  nameAr     String // Arabic name
+  totalAyahs Int
+
+  ayahs QuranAyah[]
+}
+
+model QuranAyah {
+  id         String    @id @default(uuid())
+  paraId     Int
+  para       QuranPara @relation(fields: [paraId], references: [id])
+  surahNum   Int
+  surahName  String
+  ayahNum    Int // Ayah number within surah
+  seqInPara  Int // Sequential position within para
+  textAr     String // Arabic text
+  textSimple String // Simplified for matching
+
+  @@unique([paraId, seqInPara])
+  @@index([paraId])
+}
+
+model NamazSection {
+  id         Int     @id @default(autoincrement())
+  title      String
+  titleAr    String?
+  content    String // Teaching content
+  audioRef   String? // Reference audio path
+  orderIndex Int     @unique
+}

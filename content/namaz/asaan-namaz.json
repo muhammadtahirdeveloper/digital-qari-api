@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Wudu (Ablution)",
+    "titleAr": "وضو",
+    "content": "Wudu is the Islamic procedure for cleansing parts of the body before prayer. Steps: 1) Make intention (niyyah). 2) Say Bismillah. 3) Wash hands 3 times. 4) Rinse mouth 3 times. 5) Clean nose 3 times. 6) Wash face 3 times. 7) Wash arms up to elbows 3 times. 8) Wipe head once. 9) Clean ears once. 10) Wash feet up to ankles 3 times.",
+    "orderIndex": 1
+  },
+  {
+    "title": "Niyyah (Intention for Prayer)",
+    "titleAr": "نیت",
+    "content": "Before starting any prayer, one must make the intention in their heart. The niyyah does not need to be spoken aloud. Simply intend which prayer you are about to perform (e.g., 'I intend to pray 2 rakat Fajr prayer for Allah facing the Qibla').",
+    "orderIndex": 2
+  },
+  {
+    "title": "Takbeer-e-Tahreema",
+    "titleAr": "تکبیر تحریمہ",
+    "content": "Stand facing the Qibla. Raise both hands up to the ears (men) or shoulders (women). Say 'Allahu Akbar' (Allah is the Greatest). This is the opening takbeer that begins the prayer.",
+    "orderIndex": 3
+  },
+  {
+    "title": "Qiyam (Standing Position)",
+    "titleAr": "قیام",
+    "content": "After Takbeer, fold hands on the chest (right hand over left). First recite Sana (Subhanakallahumma wa bihamdika...), then Surah Al-Fatiha, then any short surah or ayahs from the Quran.",
+    "orderIndex": 4
+  },
+  {
+    "title": "Sana (Opening Supplication)",
+    "titleAr": "ثناء",
+    "content": "Sana is recited at the beginning of prayer after Takbeer: 'Subhanakallahumma wa bihamdika wa tabarakasmuka wa ta'ala jadduka wa la ilaha ghairuk.' Translation: Glory be to You, O Allah, and praise be to You. Blessed is Your name and exalted is Your majesty. There is no god but You.",
+    "orderIndex": 5
+  },
+  {
+    "title": "Ruku (Bowing)",
+    "titleAr": "رکوع",
+    "content": "After recitation, say 'Allahu Akbar' and bow down with hands on knees, back straight. Say 'Subhana Rabbiyal Azeem' three times (Glory be to my Lord, the Most Great). Then stand up saying 'Sami Allahu liman hamidah' (Allah hears those who praise Him), followed by 'Rabbana lakal hamd' (Our Lord, to You is all praise).",
+    "orderIndex": 6
+  },
+  {
+    "title": "Sujood (Prostration)",
+    "titleAr": "سجدہ",
+    "content": "Say 'Allahu Akbar' and go into prostration. Seven body parts should touch the ground: forehead with nose, both palms, both knees, and toes of both feet. Say 'Subhana Rabbiyal A'la' three times (Glory be to my Lord, the Most High). Then sit up saying 'Allahu Akbar', then prostrate again.",
+    "orderIndex": 7
+  },
+  {
+    "title": "Tashahhud (Sitting Position)",
+    "titleAr": "تشہد",
+    "content": "After two rakahs, sit and recite Attahiyyat: 'At-tahiyyatu lillahi was-salawatu wat-tayyibatu. Assalamu alayka ayyuhan-nabiyyu wa rahmatullahi wa barakatuh. Assalamu alayna wa ala ibadillahis-saliheen. Ash-hadu alla ilaha illallahu wa ash-hadu anna Muhammadan abduhu wa rasuluh.'",
+    "orderIndex": 8
+  },
+  {
+    "title": "Durood Ibrahim",
+    "titleAr": "درود ابراہیم",
+    "content": "In the last sitting after Tashahhud, recite Durood Ibrahim: 'Allahumma salli ala Muhammadin wa ala aali Muhammadin kama sallayta ala Ibrahima wa ala aali Ibrahima innaka Hameedun Majeed. Allahumma barik ala Muhammadin wa ala aali Muhammadin kama barakta ala Ibrahima wa ala aali Ibrahima innaka Hameedun Majeed.'",
+    "orderIndex": 9
+  },
+  {
+    "title": "Dua before Salam",
+    "titleAr": "دعا قبل سلام",
+    "content": "After Durood, recite a dua. Common dua: 'Allahumma inni zalamtu nafsi zulman katheeran wa la yaghfirudh-dhunuba illa anta, faghfirli maghfiratan min indika warhamni innaka antal Ghafoorur Raheem.' Then turn face right saying 'Assalamu Alaikum wa Rahmatullah' and then left saying the same.",
+    "orderIndex": 10
+  }
+]

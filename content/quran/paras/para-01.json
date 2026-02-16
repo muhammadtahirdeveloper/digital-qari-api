@@ -1,0 +1,98 @@
+[
+  {
+    "seqInPara": 1,
+    "surahNum": 1,
+    "surahName": "Al-Fatiha",
+    "ayahNum": 1,
+    "textAr": "بِسْمِ اللَّهِ الرَّحْمَـٰنِ الرَّحِيمِ",
+    "textSimple": "بسم الله الرحمن الرحيم"
+  },
+  {
+    "seqInPara": 2,
+    "surahNum": 1,
+    "surahName": "Al-Fatiha",
+    "ayahNum": 2,
+    "textAr": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+    "textSimple": "الحمد لله رب العالمين"
+  },
+  {
+    "seqInPara": 3,
+    "surahNum": 1,
+    "surahName": "Al-Fatiha",
+    "ayahNum": 3,
+    "textAr": "الرَّحْمَـٰنِ الرَّحِيمِ",
+    "textSimple": "الرحمن الرحيم"
+  },
+  {
+    "seqInPara": 4,
+    "surahNum": 1,
+    "surahName": "Al-Fatiha",
+    "ayahNum": 4,
+    "textAr": "مَالِكِ يَوْمِ الدِّينِ",
+    "textSimple": "مالك يوم الدين"
+  },
+  {
+    "seqInPara": 5,
+    "surahNum": 1,
+    "surahName": "Al-Fatiha",
+    "ayahNum": 5,
+    "textAr": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+    "textSimple": "اياك نعبد واياك نستعين"
+  },
+  {
+    "seqInPara": 6,
+    "surahNum": 1,
+    "surahName": "Al-Fatiha",
+    "ayahNum": 6,
+    "textAr": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
+    "textSimple": "اهدنا الصراط المستقيم"
+  },
+  {
+    "seqInPara": 7,
+    "surahNum": 1,
+    "surahName": "Al-Fatiha",
+    "ayahNum": 7,
+    "textAr": "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+    "textSimple": "صراط الذين انعمت عليهم غير المغضوب عليهم ولا الضالين"
+  },
+  {
+    "seqInPara": 8,
+    "surahNum": 2,
+    "surahName": "Al-Baqarah",
+    "ayahNum": 1,
+    "textAr": "الم",
+    "textSimple": "الم"
+  },
+  {
+    "seqInPara": 9,
+    "surahNum": 2,
+    "surahName": "Al-Baqarah",
+    "ayahNum": 2,
+    "textAr": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ ۛ فِيهِ ۛ هُدًى لِلْمُتَّقِينَ",
+    "textSimple": "ذلك الكتاب لا ريب فيه هدى للمتقين"
+  },
+  {
+    "seqInPara": 10,
+    "surahNum": 2,
+    "surahName": "Al-Baqarah",
+    "ayahNum": 3,
+    "textAr": "الَّذِينَ يُؤْمِنُونَ بِالْغَيْبِ وَيُقِيمُونَ الصَّلَاةَ وَمِمَّا رَزَقْنَاهُمْ يُنْفِقُونَ",
+    "textSimple": "الذين يؤمنون بالغيب ويقيمون الصلاة ومما رزقناهم ينفقون"
+  },
+  {
+    "seqInPara": 11,
+    "surahNum": 2,
+    "surahName": "Al-Baqarah",
+    "ayahNum": 4,
+    "textAr": "وَالَّذِينَ يُؤْمِنُونَ بِمَا أُنْزِلَ إِلَيْكَ وَمَا أُنْزِلَ مِنْ قَبْلِكَ وَبِالْآخِرَةِ هُمْ يُوقِنُونَ",
+    "textSimple": "والذين يؤمنون بما انزل اليك وما انزل من قبلك وبالاخرة هم يوقنون"
+  },
+  {
+    "seqInPara": 12,
+    "surahNum": 2,
+    "surahName": "Al-Baqarah",
+    "ayahNum": 5,
+    "textAr": "أُولَـٰئِكَ عَلَىٰ هُدًى مِنْ رَبِّهِمْ ۖ وَأُولَـٰئِكَ هُمُ الْمُفْلِحُونَ",
+    "textSimple": "اولئك على هدى من ربهم واولئك هم المفلحون"
+  }
+]
